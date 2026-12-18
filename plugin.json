@@ -1,0 +1,17 @@
+{
+  "name": "mob-battery-network-efficiency",
+  "displayName": "Reducing Mobile Battery Drain, Wake Locks, and Cellular Payload Size (Giảm Hao pin Mobile, Wake Locks và Dung lượng Dữ liệu Di động)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mob-battery-network-efficiency",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Reducing Mobile Battery Drain, Wake Locks, and Cellular Payload Size | Giảm Hao pin Mobile, Wake Locks và Dung lượng Dữ liệu Di động - Tối ưu mức tiêu thụ pin và dữ liệu di động bằng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply mob-battery-network-efficiency (Giảm Hao pin Mobile, Wake Locks và Dung lượng Dữ liệu Di động) to my current task",
+    "Validate inputs and checklist for mob-battery-network-efficiency"
+  ]
+}
